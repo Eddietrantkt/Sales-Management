@@ -1,0 +1,1 @@
+"""CRM demo application package."""

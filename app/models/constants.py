@@ -1,0 +1,6 @@
+SALE_STATUSES = ("active", "inactive", "terminated")
+DEALER_STATUSES = ("active", "inactive", "suspended")
+DEALER_CONTACT_ROLES = ("owner", "director", "supervisor", "manager", "other")
+DEALER_CONTACT_STATUSES = ("active", "inactive")
+OPPORTUNITY_STATUSES = ("new", "qualified", "proposal", "negotiation", "won", "lost")
+PRODUCT_STATUSES = ("active", "inactive")
